@@ -1,0 +1,3 @@
+/Users/aleksejsmirnov/Downloads/creation/geant4_lyso_cube/build/CMakeFiles/geant4_lyso_cube.dir
+/Users/aleksejsmirnov/Downloads/creation/geant4_lyso_cube/build/CMakeFiles/edit_cache.dir
+/Users/aleksejsmirnov/Downloads/creation/geant4_lyso_cube/build/CMakeFiles/rebuild_cache.dir
